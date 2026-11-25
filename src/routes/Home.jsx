@@ -18,35 +18,36 @@ export const Home = () => {
     return (
         <div className='flex flex-col lg:flex-row grow relative  w-full pt-12' >
 
-            {/* small screen */}
-            <div className={`fixed w-full h-full block lg:hidden bg-(--color4) text-(--color1) z-30 side-bar ${ sideMenu ? 'show': "" } flex flex-col gap-4 items-center`} >
-                <div className={`cursor-pointer ${ board=== 'intro' && 'border-b-1' }`} onClick={() => {setSideMenu(false); setBoard("intro");} } >Introduction</div>
-                <div className={`cursor-pointer ${ board=== 'project' && 'border-b-1' }`} onClick={() => {setSideMenu(false); setBoard("project");} } >Project</div>
-                <div className={`cursor-pointer ${ board=== 'skill' && 'border-b-1' }`} onClick={() => {setSideMenu(false); setBoard("skill"); } } >Skill</div>
-                <div className={`cursor-pointer ${ board=== 'achievement' && 'border-b-1' }`} onClick={() => {setSideMenu(false); setBoard("achievement");} } >Achievement</div>
-                <div className={`cursor-pointer ${ board=== 'experience' && 'border-b-1' }`} onClick={() => {setSideMenu(false); setBoard("experience");} } >Experience</div>
-            </div>
 
-            <nav className='fixed top-0 left-0 right-0 bg-(--color4) text-(--color1) h-12 z-30' >
 
-                <div className='hidden lg:flex justify-evenly items-center h-12' >
-                    <div className={`cursor-pointer ${ board=== 'intro' && 'border-b-1' }`} onClick={() => setBoard("intro")} >Introduction</div>
-                    <div className={`cursor-pointer ${ board=== 'project' && 'border-b-1' }`} onClick={() => setBoard("project")} >Project</div>
-                    <div className={`cursor-pointer ${ board=== 'skill' && 'border-b-1' }`} onClick={() => setBoard("skill")} >Skill</div>
-                    <div className={`cursor-pointer ${ board=== 'achievement' && 'border-b-1' }`} onClick={() => setBoard("achievement")} >Achievement</div>
-                    <div className={`cursor-pointer ${ board=== 'experience' && 'border-b-1' }`} onClick={() => setBoard("experience")} >Experience</div>
+            <nav className='px-4 fixed top-0 left-0 right-0 bg-(--color4) text-(--color1) h-12 z-30 flex justify-between' >
+
+                <div className='h-full p-2 cursor-pointer' onClick={() => setBoard("intro")} >
+                    Md Shoaib Tasrif
+                </div>
+
+                {/* large screen */}
+                <div className='hidden lg:flex justify-evenly items-center h-12 gap-8 px-4' >
+                    <div className={`cursor-pointer box11 ${board === 'intro' && 'selected'}`} onClick={() => setBoard("intro")} >Introduction</div>
+                    <div className={`cursor-pointer box11 ${board === 'project' && 'selected'}`} onClick={() => setBoard("project")} >Project</div>
+                    <div className={`cursor-pointer box11 ${board === 'skill' && 'selected'}`} onClick={() => setBoard("skill")} >Skill</div>
+                    <div className={`cursor-pointer box11 ${board === 'achievement' && 'selected'}`} onClick={() => setBoard("achievement")} >Achievement</div>
+                    <div className={`cursor-pointer box11 ${board === 'experience' && 'selected'}`} onClick={() => setBoard("experience")} >Experience</div>
 
                 </div>
 
-                <IoMenu className='block lg:hidden text-2xl m-3' onClick={ () => setSideMenu(prev => !prev) } />
-                
+                <IoMenu className='block lg:hidden text-2xl m-3' onClick={() => setSideMenu(prev => !prev)} />
+
+                {/* small screen */}
+                <div className={`fixed top-12 w-full h-full block lg:hidden bg-(--color4) text-(--color1) z-30 side-bar ${sideMenu ? 'show' : ""} flex flex-col gap-4 items-center py-4`} >
+                    <div className={`cursor-pointer ${board === 'intro' && 'border-b-1'}`} onClick={() => { setSideMenu(false); setBoard("intro"); }} >Introduction</div>
+                    <div className={`cursor-pointer ${board === 'project' && 'border-b-1'}`} onClick={() => { setSideMenu(false); setBoard("project"); }} >Project</div>
+                    <div className={`cursor-pointer ${board === 'skill' && 'border-b-1'}`} onClick={() => { setSideMenu(false); setBoard("skill"); }} >Skill</div>
+                    <div className={`cursor-pointer ${board === 'achievement' && 'border-b-1'}`} onClick={() => { setSideMenu(false); setBoard("achievement"); }} >Achievement</div>
+                    <div className={`cursor-pointer ${board === 'experience' && 'border-b-1'}`} onClick={() => { setSideMenu(false); setBoard("experience"); }} >Experience</div>
+                </div>
+
             </nav>
-
-
-
-
-            <Banner />
-
 
 
             {board === "intro" && <About />}
@@ -54,11 +55,6 @@ export const Home = () => {
             {board === "project" && <Project />}
             {board === "achievement" && <Achievement />}
             {board === "experience" && <Experience />}
-
-
-
-
-
 
 
         </div>

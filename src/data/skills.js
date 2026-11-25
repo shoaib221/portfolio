@@ -95,7 +95,7 @@ export const achievements = [
         description: "Issued by Codeforces on February 2024",
         photo: "/cf.jpg",
         image: "/cf.jpg",
-        source: ""
+        source: "https://codeforces.com/profile/_shoaib_221"
     },
     {
         name: "Web Development - Level I",
@@ -111,30 +111,32 @@ export const achievements = [
 
 
 export const contacts = [
-    {
-        name: "Resume",
-        photo: "/resume.jpg",
-        link: "https://portfolio-shoaib221.netlify.app/Md_Shoaib_Tasrif_Emon_Resume.pdf"
-    },
+    
     {
         name: "GitHub",
         photo: "/github.png",
         link: "https://github.com/shoaib221"
     },
-    {
-        name: "shoaibtasrif326@gmail.com",
-        photo: "/mail.jpg",
-        link: "https://mail.google.com/mail/u/0/?tf=cm&fs=1&to=shoaibtasrif326@gmail.com&hl=en-GB"
-    },
+    
     {
         name: "Codeforces",
         photo: "/cf.jpg",
         link: "https://codeforces.com/profile/_shoaib_221"
     },
+    // {
+    //     name: "Linkedin",
+    //     photo: "/leetcode.png",
+    //     link: "https://linkedin.com/in/shoib221"
+    // },
     {
         name: "Leetcode",
         photo: "/leetcode.png",
         link: "https://leetcode.com/u/shoaibtasrif326"
+    },
+    {
+        name: "Resume",
+        photo: "/resume.jpg",
+        link: "https://portfolio-shoaib221.netlify.app/Md_Shoaib_Tasrif_Emon_Resume.pdf"
     },
 ]
 
@@ -146,23 +148,23 @@ export const education = [
 
     {
         name: `Shahjalal University of Science & Technology, Sylhet`,
-        name2: "Software Engineering (B.Sc. not graduated) | 2017 - 2022",
+        name2: "BSc (dropout) in Software Engineering  (2017 - 2022)",
         photo: "/sust.png",
         link: "https://www.sust.edu"
         
     },
-    {
-        name: `Notre Dame College, Dhaka`,
-        name2: "Higher Secondary Certificate (HSC) | 2014-2016",
-        photo: "/ndc.png",
-        link: "https://ndc.edu.bd"
-    },
-    {
-        name: `Barishal Zilla School, Barishal`,
-        name2: "Secondary Certificate (SSC) | 2014",
-        photo: "/bzs.jpg",
-        link: "https://bzsb.edu.bd/"
-    },
+    // {
+    //     name: `Notre Dame College, Dhaka`,
+    //     name2: "Higher Secondary Certificate (HSC) | 2014-2016",
+    //     photo: "/ndc.png",
+    //     link: "https://ndc.edu.bd"
+    // },
+    // {
+    //     name: `Barishal Zilla School, Barishal`,
+    //     name2: "Secondary Certificate (SSC) | 2014",
+    //     photo: "/bzs.jpg",
+    //     link: "https://bzsb.edu.bd/"
+    // },
     
 ]
 

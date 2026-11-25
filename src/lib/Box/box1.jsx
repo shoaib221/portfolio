@@ -51,13 +51,8 @@ export const Box13 = ({ job }) => {
 
     return (
         <div className='p-2 box-1 flex flex-col gap-1 justify-between' >
-            <div className='flex gap-4 items-center text-(--color4)' >
-                <FaGlobe  />
-                <div className='header-2'  > {job.name}  </div>
-                <div title='Visit Live' onClick={() => window.open(job.live, "_blank", "noopener,noreferrer")} className='button-5' >live</div>
-                <button className='button-5' onClick={() => window.open(job.source, "_blank", "noopener,noreferrer")}>
-                    source
-                </button>
+            <div className='flex gap-4  items-center text-(--color4)'  >
+                <div className='header-2 cursor-pointer hover:underline' onClick={() => window.open(job.source, "_blank", "noopener,noreferrer")} > {job.name}  </div>
             </div>
             
             <div className='text-justify' > {job.description} </div>
@@ -96,10 +91,13 @@ export const Box15 = ({ job }) => {
 
             <div className='flex gap-2 items-center' >
                 <div className='h-8 w-8 bg-cover bg-center rounded-full' style={{ backgroundImage : `url(${ job.image })` }} > </div>
-                <div className='header-2' >{job.name} </div>
-                <button className='button-5' onClick={() => window.open(job.source, "_blank", "noopener,noreferrer")}>
-                    view
-                </button>
+                <div 
+                    className='header-2 cursor-pointer hover:underline' 
+                    onClick={() => window.open(job.source, "_blank", "noopener,noreferrer")} 
+                >
+                    {job.name}  
+                </div>
+                
             </div>
             
             <div className='text-justify' > {job.description} </div>

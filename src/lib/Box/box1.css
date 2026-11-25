@@ -10,9 +10,7 @@
 }
 
 .box-1:hover {
-    box-shadow:
-        0 0 0.5rem var(--shadow-1),
-        0 0 1rem var(--shadow-2);
+    background-color: rgb(235, 235, 235);
     
 }
 
@@ -23,4 +21,13 @@
     border-radius: 10px;
 }
 
+.box11 {
+    color: rgb(220, 220, 220);
+    cursor: pointer;
+}
+
+.box11.selected {
+    color: rgb(255, 255, 255);
+    
+}
 
