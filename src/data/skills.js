@@ -111,7 +111,11 @@ export const achievements = [
 
 
 export const contacts = [
-    
+    {
+        name: "Linkedin",
+        photo: "/linkedin.png",
+        link: "https://www.linkedin.com/in/shoaibtasrif052/"
+    },
     {
         name: "GitHub",
         photo: "/github.png",
@@ -123,11 +127,6 @@ export const contacts = [
         photo: "/cf.jpg",
         link: "https://codeforces.com/profile/_shoaib_221"
     },
-    // {
-    //     name: "Linkedin",
-    //     photo: "/leetcode.png",
-    //     link: "https://linkedin.com/in/shoib221"
-    // },
     {
         name: "Leetcode",
         photo: "/leetcode.png",

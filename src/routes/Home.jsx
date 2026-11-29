@@ -23,7 +23,7 @@ export const Home = () => {
             <nav className='px-4 fixed top-0 left-0 right-0 bg-(--color4) text-(--color1) h-12 z-30 flex justify-between' >
 
                 <div className='h-full p-2 cursor-pointer' onClick={() => setBoard("intro")} >
-                    Md Shoaib Tasrif
+                    Md Shoaib Tasrif Emon
                 </div>
 
                 {/* large screen */}
